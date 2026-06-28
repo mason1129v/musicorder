@@ -1,0 +1,285 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html{
+    scroll-behavior: smooth;
+    background-color: black;
+}
+
+body{
+    font-family: 'MS PMincho','Hiragino Mincho ProN','Hiragino Mincho Pro','serif';
+    animation: fadeIn 3s ease;
+}
+
+@keyframes fadeIn{
+    from{opacity: 0.3;}
+    to{opacity: 1;}
+}
+
+.title{
+    width: 100%;
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+    padding: 15px;
+    color: white;
+    text-shadow: 0 0 20px greenyellow;
+}
+
+.title>p{
+    margin-top: 20px;
+}
+
+.sub-title{
+    width: 100%;
+    text-align: center;
+    font-size: 30px;
+    color: white;
+    text-shadow: 0 0 10px greenyellow;
+    margin-bottom: 15px;
+}
+
+#order,#history{
+    margin: 30px;
+    text-align: center;
+}
+
+.raw{
+    width: 95%;
+    margin: auto;
+    padding: 10px;
+    display: flex;
+    justify-content:space-around;
+    flex-wrap: wrap;
+}
+
+.item{
+    /* width: 22%; */
+    width: 14%;
+    margin: 10px;
+    /* min-width: 250px; */
+    min-width: 180px;
+    padding: 10px;
+    border: 1px solid lightgreen;
+    box-shadow: 0 0 10px lightgreen,inset 0 0 10px lightgreen;
+    border-radius: 10px;
+    text-align: center;
+    background-image: none;
+    transition: 1s;
+    background-color: rgba(255,255, 255, 0.2);
+}
+
+.fake{
+    width: 14%;
+    margin: 10px;
+    min-width: 180px;
+    height: 0;
+}
+
+/*item background change color*/
+#yorunikakeru:hover{
+    background-color: rgba(238, 126, 144, 0.7);
+    border: 1px solid rgb(238,126,144);
+    box-shadow: 0 0 10px rgb(238,126,144),inset 0 0 10px rgb(238,126,144);
+}
+
+#lemon:hover{
+    background-color: rgba(127, 255, 212,0.7);
+    border: 1px solid rgb(127,255,212);
+    box-shadow: 0 0 10px rgb(127,255,212),inset 0 0 10px rgb(127,255,212);
+}
+
+#pretender:hover{
+    background-color: rgba(246, 138, 71, 0.7);
+    border: 1px solid rgb(246, 138, 71);
+    box-shadow: 0 0 10px rgb(246, 138, 71),inset 0 0 10px rgb(246, 138, 71);
+}
+
+#ussewa:hover{
+    background-color: rgba(82, 134, 246, 0.7);
+    border: 1px solid rgb(82, 134, 246);
+    box-shadow: 0 0 10px rgb(82, 134, 246),inset 0 0 10px rgb(82, 134, 246);
+}
+
+#bansanka:hover{
+    background-color: rgba(215, 107, 215, 0.7);
+    border: 1px solid rgb(215, 107, 215);
+    box-shadow: 0 0 10px rgb(215, 107, 215),inset 0 0 10px rgb(215, 107, 215);
+}
+
+#doraifurawa:hover{
+    background-color: rgba(205, 205, 205, 0.7);
+    border: 1px solid rgb(205, 205, 205);
+    box-shadow: 0 0 10px rgb(205, 205, 205),inset 0 0 10px rgb(205, 205, 205);
+}
+
+#lilac:hover{
+    background-color: rgba(230, 194, 255, 0.7);
+    border: 1px solid rgb(230, 194, 255);
+    box-shadow: 0 0 10px rgb(230, 194, 255),inset 0 0 10px rgb(230, 194, 255);
+}
+
+#onelove:hover{
+    background-color: rgba(172, 227, 251, 0.7);
+    border: 1px solid rgb(172, 227, 251);
+    box-shadow: 0 0 10px rgb(172, 227, 251),inset 0 0 10px rgb(172, 227, 251);
+}
+
+#kokoniwanaimono:hover{
+    background-color: rgba(198, 145, 250, 0.7);
+    border: 1px solid rgb(198, 145, 250);
+    box-shadow: 0 0 10px rgb(198, 145, 250),inset 0 0 10px rgb(198, 145, 250);
+}
+
+#christmassong:hover{
+    background-color: rgba(127, 127, 127,0.7);
+    border: 1px solid rgb(127,127,127);
+    box-shadow: 0 0 10px rgb(127,127,127),inset 0 0 10px rgb(127,127,127);
+}
+
+#weare:hover{
+    background-color: rgba(248, 236, 71, 0.7);
+    border: 1px solid rgb(248, 236, 71);
+    box-shadow: 0 0 10px rgb(248, 236, 71),inset 0 0 10px rgb(248, 236, 71);
+}
+
+#kataomoi:hover{
+    background-color: rgba(194, 174, 137, 0.7);
+    border: 1px solid rgb(194, 174, 137);
+    box-shadow: 0 0 10px rgb(194, 174, 137),inset 0 0 10px rgb(194, 174, 137);
+}
+
+.img{
+    width: 60%;
+    border-radius: 10px;
+    margin: 5px;
+}
+
+#music-name{
+    margin: 5px;
+    font-size: 18px;
+    color: white;
+}
+
+.singer{
+    margin: 5px;
+    font-size: 16px;
+    color: white;
+}
+
+.price{
+    margin: 5px;
+    font-size: 18px;
+    color: white;
+}
+
+.num{
+    margin: 5px auto;
+    padding: 5px 10px;
+    border-radius: 10px;
+    width: 80%;
+    border: none;
+    transition: 1s;
+}
+
+.num:hover{
+    cursor: pointer;
+}
+
+.num:focus{
+    outline: none;
+    box-shadow: 0 0 10px white;
+}
+
+.btn{
+    margin: 10px;
+    width: 150px;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 20px;
+    font-family: 'MS PMincho','Hiragino Mincho ProN','Hiragino Mincho Pro','serif';
+    border: none;
+    box-shadow: 0 0 10px white;
+    transition: 1s;
+}
+
+.btn:hover{
+    cursor: pointer;
+    background-color: lightgreen;
+    box-shadow: 0 0 20px lightgreen;
+}
+
+hr{
+    width: 85%;
+    border-color: lightgreen;
+    margin: 10px auto;
+}
+
+#order-list{
+    width: 92%;
+    margin: 20px auto;
+    padding: 10px;
+    /* border: 1px solid lightgreen; */
+    border-radius: 10px;
+    box-shadow: 0 0 10px lightgreen,inset 0 0 10px lightgreen;
+    color: white;
+    border-collapse: collapse;
+}
+
+#order-list td{
+    padding: 10px;
+    box-shadow: 0 0 5px lightgreen;
+    background-color: rgba(255,255, 255, 0.2);
+}
+
+.last-tr td{
+    background-color: rgba(255,255, 255, 0.2);
+}
+
+.orderImg{
+    width: 80%;
+}
+
+thead tr td:first-child{
+    border-radius: 10px 0 0 0 ;
+}
+
+thead tr td:last-child{
+    border-radius: 0 10px 0 0 ;
+}
+
+.last-tr td:first-child{
+    border-radius: 0 0 0 10px;
+}
+
+.last-tr td:last-child{
+    border-radius: 0 0 10px 0;
+}
+
+
+thead td{
+    text-align: center;
+    width:7% ;
+    background-color: rgba(255,255, 255, 0.2);
+}
+
+
+tbody td:last-child{
+    text-align: right;
+}
+
+td img{
+    width: 80%;
+    border-radius: 10px;
+}
+
+footer{
+    color: white;
+    text-align: center;
+    font-size: 16px;
+    margin-bottom: 10px;
+    text-shadow: 0 0 10px white;
+}

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>注文</title>
+    <link rel="stylesheet" href="css/order.css">
+</head>
+<body>
+    <header class="title">
+        <p>カラオケ注文システム</p>
+    </header>
+    <div class="">
+        <form id="order">
+            <p class="sub-title">曲選択</p>
+            <!--乃木坂　back number oneokrock aimer-->
+            <div class="raw" >
+                <div class="item" id="yorunikakeru">
+                    <img src="images/yorunikakeru.jpg" class="img">
+                    <p class="singer">YOASOBI</p>
+                    <p id="music-name">夜に駆ける</p>
+                    <div class="price"><span name="price-int">120</span><span>円</span></div>
+                    <input type="number" class="num" value="0" min="0">
+                </div>
+                <div class="item" id="lemon">
+                    <img src="images/lemon.jpg" class="img">
+                    <p class="singer">米津玄師</p>
+                    <p id="music-name">Lemon</p>
+                    <div class="price"><span name="price-int">200</span><span>円</span></div>
+                    <input type="number" class="num" value="0" min="0">
+                </div>
+                <div class="item" id="pretender">
+                    <img src="images/pretender.jpg" class="img">
+                    <p class="singer">Official髭男dism</p>
+                    <p id="music-name">Pretender</p>
+                    <div class="price"><span name="price-int">180</span><span>円</span></div>
+                    <input type="number" class="num" value="0" min="0">
+                </div>
+                <div class="item" id="ussewa">
+                    <img src="images/ussewa.jpg" class="img">
+                    <p class="singer">Ado</p>
+                    <p id="music-name">うっせぇわ</p>
+                    <div class="price"><span name="price-int">175</span><span>円</span></div>
+                    <input type="number" class="num" value="0" min="0">
+                </div>
+                <div class="item" id="bansanka">
+                    <img src="images/bansanka.jpg" class="img">
+                    <p class="singer">tuki.</p>
+                    <p id="music-name">晩餐歌</p>
+                    <div class="price"><span name="price-int">165</span><span>円</span></div>
+                    <input type="number" class="num" value="0" min="0">
+                </div>
+                <div class="item" id="doraifurawa">
+                    <img src="images/doraifurawa.jpg" class="img">
+                    <p class="singer">優里</p>
+                    <p id="music-name">ドライフラワー</p>
+                    <div class="price"><span name="price-int">155</span><span>円</span></div>
+                    <input type="number" class="num" value="0" min="0">
+                </div>
+                <div class="item" id="lilac">
+                    <img src="images/lilac.jpg" class="img">
+                    <p class="singer">Mrs. GREEN APPLE</p>
+                    <p id="music-name">ライラック</p>
+                    <div class="price"><span name="price-int">190</span><span>円</span></div>
+                    <input type="number" class="num" value="0" min="0">
+                </div>
+                <div class="item" id="onelove">
+                    <img src="images/onelove.jpg" class="img">
+                    <p class="singer">嵐</p>
+                    <p id="music-name">One Love</p>
+                    <div class="price"><span name="price-int">185</span><span>円</span></div>
+                    <input type="number" class="num" value="0" min="0">
+                </div>
+                <div class="item" id="kokoniwanaimono">
+                    <img src="images/kokoniwanaimono.jpg" class="img">
+                    <p class="singer">乃木坂46</p>
+                    <p id="music-name">ここにはないもの</p>
+                    <div class="price"><span name="price-int">170</span><span>円</span></div>
+                    <input type="number" class="num" value="0" min="0">
+                </div>
+                <div class="item" id="christmassong">
+                    <img src="images/chirstmassong.jpg" class="img">
+                    <p class="singer">back number</p>
+                    <p id="music-name">クリスマスソング</p>
+                    <div class="price"><span name="price-int">160</span><span>円</span></div>
+                    <input type="number" class="num" value="0" min="0">
+                </div>
+                <div class="item" id="weare">
+                    <img src="images/weare.jpg" class="img">
+                    <p class="singer">ONE OK ROCK</p>
+                    <p id="music-name">We Are</p>
+                    <div class="price"><span name="price-int">150</span><span>円</span></div>
+                    <input type="number" class="num" value="0" min="0">
+                </div>
+                <div class="item" id="kataomoi">
+                    <img src="images/kataomoi.jpg" class="img">
+                    <p class="singer">Aimer</p>
+                    <p id="music-name">カタオモイ</p>
+                    <div class="price"><span name="price-int">140</span><span>円</span></div>
+                    <input type="number" class="num" value="0" min="0">
+                </div>
+                <div class="fake"></div>
+                <div class="fake"></div>
+                <div class="fake"></div>
+            </div>
+            <button type="button" class="btn" id="order-btn">注文する</button>
+            <button type="reset" class="btn" id="reset-btn">リセット</button>
+        </form>
+    </div>
+    <hr>
+    <div>
+        <form id="history">
+            <p class="sub-title">注文履歴</p>
+            <table id="order-list">
+                <thead>
+                    <tr>
+                        <td></td>
+                        <td><img src="images/yorunikakeru.jpg"></td>
+                        <td><img src="images/lemon.jpg"></td>
+                        <td><img src="images/pretender.jpg"></td>
+                        <td><img src="images/ussewa.jpg"></td>
+                        <td><img src="images/bansanka.jpg"></td>
+                        <td><img src="images/doraifurawa.jpg"></td>
+                        <td><img src="images/lilac.jpg"></td>
+                        <td><img src="images/onelove.jpg"></td>
+                        <td><img src="images/kokoniwanaimono.jpg"></td>
+                        <td><img src="images/chirstmassong.jpg"></td>
+                        <td><img src="images/weare.jpg"></td>
+                        <td><img src="images/kataomoi.jpg"></td>
+                        <td>合計</td>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="last-tr">
+                        <td colspan="13"></td>
+                        <td><span id="defaultYen">円</span></td>
+                    </tr>
+                </tbody>
+            </table>
+            <button type="button" class="btn" id="check-btn">会計する</button>
+        </form>
+    </div>
+    <footer>Copyright &copy; 2026 Go Mouken(25CA0220), All rights reserved.</footer>
+    <script src="js/order.js"></script>
+    <script src="js/check.js"></script>
+</body>
+</html>
